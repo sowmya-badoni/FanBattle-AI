@@ -1,154 +1,144 @@
 <div align="center">
 
-# ⚡ FanBattle AI
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=42&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=FanBattle+AI;Realtime+Sports+Gamification;AI-Powered+Tournament+Experience;Level+Up+Your+Fandom" />
 
-### AI-Powered Gamified Sports Engagement Platform
+<br/>
+
+### 🏆 AI-Powered Sports Engagement Platform
 
 <p align="center">
-  Turn tournament fandom into an addictive realtime experience.
+An immersive realtime tournament experience driven by predictions, streaks, AI personalization, and gamified competition.
 </p>
 
 <br/>
 
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
-![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nextjs,typescript,firebase,tailwind,vercel" />
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:06b6d4&height=140&section=header&text=FanBattle%20AI&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+![Stars](https://img.shields.io/github/stars/sowmya-badoni/FanBattle-AI?style=for-the-badge&color=00F7FF)
+![Forks](https://img.shields.io/github/forks/sowmya-badoni/FanBattle-AI?style=for-the-badge&color=7C3AED)
+![Issues](https://img.shields.io/github/issues/sowmya-badoni/FanBattle-AI?style=for-the-badge&color=F43F5E)
 
 </div>
 
 ---
 
-# 🧠 Overview
+# ⚡ What is FanBattle AI?
 
-FanBattle AI is a realtime AI-powered sports engagement platform designed to transform passive viewers into active tournament participants.
+FanBattle AI transforms passive sports viewers into active tournament participants through:
 
-Users can:
-- 🔮 Make live match predictions
-- ⚡ Maintain streaks
-- 🏆 Earn XP & badges
-- 🤖 Receive AI-generated challenges
-- 📈 Climb realtime leaderboards
-- 🎮 Experience gamified tournament progression
+- 🔮 Live predictions
+- ⚡ XP & streak systems
+- 🏆 Competitive leaderboards
+- 🤖 AI-generated fan challenges
+- 🎮 Gamified tournament progression
+- 📊 Adaptive engagement mechanics
 
-The platform adapts dynamically to user behavior using AI personalization systems.
+The platform evolves dynamically based on fan behavior and participation.
 
 ---
 
-# ✨ Features
+# 🎯 Key Features
 
-## 🎯 Realtime Prediction Engine
-- Predict match winners
-- Score predictions
-- MVP predictions
-- Live tournament simulation
+<table>
+<tr>
+<td width="50%">
 
-## 🔥 Gamification System
+## 🔥 Gamification Engine
 - XP progression
-- Rank levels
+- Fan levels
 - Achievement badges
-- Streak tracking
-- Reward loops
+- Daily streaks
+- Reward systems
 
-## 🤖 AI Challenge Engine
-- Personalized fan missions
-- Adaptive challenges
-- Motivational AI nudges
-- Engagement recommendations
+</td>
 
-## 📊 Live Leaderboards
-- Global rankings
-- Realtime updates
-- XP tracking
-- Competitive progression
-
-## 🏟️ Tournament Hub
-- Fixtures
-- Standings
-- Match simulations
-- Live engagement system
-
----
-
-# 🖼️ Screenshots
-
-## 🏠 Homepage
-<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
-
----
-
-## 🏆 Leaderboard
-<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
-
----
+<td width="50%">
 
 ## 🤖 AI Challenge System
-<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
+- Personalized quests
+- Adaptive difficulty
+- Smart engagement loops
+- AI-generated missions
 
----
+</td>
+</tr>
 
-## ⚽ Tournament Dashboard
-<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
+<tr>
+<td width="50%">
+
+## 📊 Live Tournament Hub
+- Match fixtures
+- Standings
+- Tournament simulator
+- Realtime updates
+
+</td>
+
+<td width="50%">
+
+## 🏆 Competitive Ecosystem
+- Global leaderboards
+- Fan rankings
+- Match predictions
+- Realtime scoring
+
+</td>
+</tr>
+</table>
 
 ---
 
 # 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Next.js 15 | Frontend Framework |
-| TypeScript | Type Safety |
-| TailwindCSS | UI Styling |
-| Framer Motion | Animations |
-| Firebase | Realtime Backend |
-| Gemini AI | AI Challenge Generation |
-| Vercel | Deployment |
+<div align="center">
+
+| Frontend | Backend | AI | Deployment |
+|---|---|---|---|
+| Next.js 15 | Firebase | Gemini AI | Vercel |
+| TypeScript | Realtime DB | AI Challenges | Cloud Hosting |
+| TailwindCSS | Authentication | Personalization | CI/CD |
+
+</div>
 
 ---
 
-# ⚡ AI Features
+# 🧠 AI Personalization Engine
 
-### 🧠 Personalized Engagement
-The AI analyzes:
-- prediction accuracy
-- favorite teams
-- participation frequency
-- streak patterns
+The AI system analyzes:
+
+```txt
+✔ Prediction Accuracy
+✔ User Participation
+✔ Favorite Teams
+✔ Engagement Patterns
+✔ Streak Activity
+```
 
 Then dynamically generates:
-- adaptive challenges
-- engagement nudges
-- personalized quests
-- motivational prompts
+- custom fan journeys
+- adaptive quests
+- retention nudges
+- personalized missions
 
 ---
 
-# 🚀 Local Setup
+# 🚀 Getting Started
 
-## 1️⃣ Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/sowmya-badoni/FanBattle-AI.git
 ```
 
----
-
-## 2️⃣ Install Dependencies
+## Install Dependencies
 
 ```bash
 npm install
 ```
 
----
-
-## 3️⃣ Start Development Server
+## Start Development Server
 
 ```bash
 npm run dev
@@ -158,56 +148,51 @@ npm run dev
 
 # 🌐 Deployment
 
-Deployed using:
-
-- :contentReference[oaicite:0]{index=0}
-- :contentReference[oaicite:1]{index=1}
+Hosted using:
+- ▲ Vercel
+- 🔥 Firebase
 
 ---
 
-# 🧩 Architecture
+# 🏗️ System Architecture
 
 ```txt
-Frontend (Next.js)
-        ↓
-Realtime Engine (Firebase)
-        ↓
-AI Personalization Layer (Gemini AI)
-        ↓
-Gamification System
-        ↓
-Leaderboard & Tournament Engine
+ User
+   ↓
+Frontend UI (Next.js)
+   ↓
+Realtime Firebase Engine
+   ↓
+AI Personalization Layer
+   ↓
+Gamification Logic
+   ↓
+Leaderboard & Tournament System
 ```
 
 ---
 
-# 🛣️ Future Roadmap
+# 🔮 Future Scope
 
-- 🎤 Voice AI commentator
-- 🧑‍🤝‍🧑 Multiplayer fan leagues
+- 🎤 Voice AI commentary
 - 📱 Mobile application
-- 📡 Live sports API integrations
-- 🧠 Advanced prediction analytics
-- 🎮 Fantasy sports mode
+- 🧑‍🤝‍🧑 Multiplayer fan leagues
+- 📡 Live sports APIs
+- 🧠 Advanced analytics
+- 🎮 Fantasy sports integration
 
 ---
 
-# 👨‍💻 Contributors
+# 👨‍💻 Built For
 
-Built for AI Sports Innovation Hackathon 🚀
-
----
-
-# 📜 License
-
-MIT License
+🏆 AI Sports Innovation Hackathon
 
 ---
 
 <div align="center">
 
-### ⭐ If you like this project, give it a star ⭐
+## ⭐ Level Up the Repo With a Star ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0f172a&height=120&section=footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&duration=2000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Realtime+Sports+Engagement;Gamified+Fan+Experience;Built+With+AI+%26+Passion" />
 
 </div>
