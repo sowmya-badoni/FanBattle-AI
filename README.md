@@ -1,112 +1,213 @@
-# FanBattle AI
+<div align="center">
 
-FanBattle AI is a working full-stack MVP for realtime sports fan engagement. Users sign in, predict match winners/scores/MVPs, earn XP, build streaks, unlock badges, climb a live leaderboard, and receive AI-personalized challenges during a simulated tournament season.
+# ⚡ FanBattle AI
 
-## Stack
+### AI-Powered Gamified Sports Engagement Platform
 
-- Next.js 15 App Router
-- TypeScript
-- TailwindCSS
-- Firebase Auth and Firestore
-- Gemini API via `app/api/challenge`
-- Framer Motion
-- Shadcn-style UI primitives in `components/ui`
+<p align="center">
+  Turn tournament fandom into an addictive realtime experience.
+</p>
 
-## What Works
+<br/>
 
-- Google auth when Firebase env vars are configured
-- Persistent demo auth fallback when Firebase is not configured
-- Firestore-backed users, matches, predictions, and leaderboard
-- LocalStorage realtime fallback for demo and offline development
-- Match simulator with kickoff, score updates, MVPs, event feed, and completion
-- Prediction locking once matches start
-- Automatic XP, level, streak, rank tier, and badge awards after completion
-- Dynamic badges: Streak Master, Perfect Predictor, Comeback King, Tournament Grinder
-- Gemini-generated daily challenge with a deterministic fallback
-- `Simulate Tournament` button that seeds fixtures, auto-submits demo predictions, runs live scores, resolves matches, and updates rewards
+![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
 
-## Firebase Setup
+<br/>
 
-1. Create a Firebase project at <https://console.firebase.google.com>.
-2. Add a Web app.
-3. Enable Authentication, then enable Google as a sign-in provider.
-4. Create a Firestore database.
-5. Add these development security rules while testing:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:06b6d4&height=140&section=header&text=FanBattle%20AI&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
-```txt
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /{document=**} {
-      allow read, write: if request.auth != null;
-    }
-  }
-}
-```
+</div>
 
-6. Copy `.env.example` to `.env.local` and fill in:
+---
+
+# 🧠 Overview
+
+FanBattle AI is a realtime AI-powered sports engagement platform designed to transform passive viewers into active tournament participants.
+
+Users can:
+- 🔮 Make live match predictions
+- ⚡ Maintain streaks
+- 🏆 Earn XP & badges
+- 🤖 Receive AI-generated challenges
+- 📈 Climb realtime leaderboards
+- 🎮 Experience gamified tournament progression
+
+The platform adapts dynamically to user behavior using AI personalization systems.
+
+---
+
+# ✨ Features
+
+## 🎯 Realtime Prediction Engine
+- Predict match winners
+- Score predictions
+- MVP predictions
+- Live tournament simulation
+
+## 🔥 Gamification System
+- XP progression
+- Rank levels
+- Achievement badges
+- Streak tracking
+- Reward loops
+
+## 🤖 AI Challenge Engine
+- Personalized fan missions
+- Adaptive challenges
+- Motivational AI nudges
+- Engagement recommendations
+
+## 📊 Live Leaderboards
+- Global rankings
+- Realtime updates
+- XP tracking
+- Competitive progression
+
+## 🏟️ Tournament Hub
+- Fixtures
+- Standings
+- Match simulations
+- Live engagement system
+
+---
+
+# 🖼️ Screenshots
+
+## 🏠 Homepage
+<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
+
+---
+
+## 🏆 Leaderboard
+<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
+
+---
+
+## 🤖 AI Challenge System
+<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
+
+---
+
+## ⚽ Tournament Dashboard
+<img width="100%" src="YOUR_SCREENSHOT_LINK"/>
+
+---
+
+# 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 15 | Frontend Framework |
+| TypeScript | Type Safety |
+| TailwindCSS | UI Styling |
+| Framer Motion | Animations |
+| Firebase | Realtime Backend |
+| Gemini AI | AI Challenge Generation |
+| Vercel | Deployment |
+
+---
+
+# ⚡ AI Features
+
+### 🧠 Personalized Engagement
+The AI analyzes:
+- prediction accuracy
+- favorite teams
+- participation frequency
+- streak patterns
+
+Then dynamically generates:
+- adaptive challenges
+- engagement nudges
+- personalized quests
+- motivational prompts
+
+---
+
+# 🚀 Local Setup
+
+## 1️⃣ Clone Repository
 
 ```bash
-NEXT_PUBLIC_FIREBASE_API_KEY=
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
-NEXT_PUBLIC_FIREBASE_APP_ID=
+git clone https://github.com/sowmya-badoni/FanBattle-AI.git
 ```
 
-Without these values, the app intentionally runs in demo mode using local persistence.
+---
 
-## Gemini Setup
-
-1. Create an API key in Google AI Studio.
-2. Add it to `.env.local`:
-
-```bash
-GEMINI_API_KEY=
-```
-
-If no key is present, the challenge endpoint returns adaptive fallback quests based on user stats.
-
-## Run Locally
+## 2️⃣ Install Dependencies
 
 ```bash
 npm install
+```
+
+---
+
+## 3️⃣ Start Development Server
+
+```bash
 npm run dev
 ```
 
-Open <http://localhost:3000>.
+---
 
-## Demo Flow
+# 🌐 Deployment
 
-1. Start a demo session or sign in with Google.
-2. Click `Simulate Tournament`.
-3. Watch matches move from scheduled to live to completed.
-4. Predictions lock at kickoff.
-5. Completed matches automatically award XP, streaks, badges, and leaderboard movement.
+Deployed using:
 
-## Deploy
+- :contentReference[oaicite:0]{index=0}
+- :contentReference[oaicite:1]{index=1}
 
-### Vercel
+---
 
-1. Push this repository to GitHub.
-2. Import it in Vercel.
-3. Add the Firebase and Gemini environment variables.
-4. Deploy.
+# 🧩 Architecture
 
-### Firebase Hosting
+```txt
+Frontend (Next.js)
+        ↓
+Realtime Engine (Firebase)
+        ↓
+AI Personalization Layer (Gemini AI)
+        ↓
+Gamification System
+        ↓
+Leaderboard & Tournament Engine
+```
 
-Next.js SSR works best through Firebase App Hosting or Cloud Run. For Firebase App Hosting:
+---
 
-1. Connect the repo in Firebase App Hosting.
-2. Add environment variables.
-3. Deploy from the Firebase console workflow.
+# 🛣️ Future Roadmap
 
-## Project Structure
+- 🎤 Voice AI commentator
+- 🧑‍🤝‍🧑 Multiplayer fan leagues
+- 📱 Mobile application
+- 📡 Live sports API integrations
+- 🧠 Advanced prediction analytics
+- 🎮 Fantasy sports mode
 
-- `app/page.tsx` - main product experience and realtime orchestration
-- `app/api/challenge/route.ts` - Gemini AI challenge endpoint
-- `lib/game-engine.ts` - match simulation, XP, levels, standings, badges
-- `lib/firebase.ts` - Firebase adapters and local demo fallback
-- `lib/demo-data.ts` - teams, fixtures, players, seeded leaderboard users
-- `components/ui/*` - reusable shadcn-style UI primitives
+---
+
+# 👨‍💻 Contributors
+
+Built for AI Sports Innovation Hackathon 🚀
+
+---
+
+# 📜 License
+
+MIT License
+
+---
+
+<div align="center">
+
+### ⭐ If you like this project, give it a star ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0f172a&height=120&section=footer"/>
+
+</div>
